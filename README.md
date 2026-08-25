@@ -82,6 +82,7 @@ flowchart TB
 | AT-0013 | 🧩 思考フレームワーク | [なぜなぜ分析](./thinking-frameworks/5-whys.md)（5 Whys） | 「なぜ」を繰り返して根本原因に迫る |
 | AT-0014 | 🧩 思考フレームワーク | [KWLチャート](./thinking-frameworks/kwl-chart.md)（KWL Chart） | 知っている・知りたい・学んだの3列で学習を整理 |
 | AT-0015 | 🧩 思考フレームワーク | [意思決定マトリクス](./thinking-frameworks/decision-matrix.md)（Decision Matrix） | 選択肢を共通の評価基準で横並びに評価して決める |
+| AT-0037 | 🧩 思考フレームワーク | [観分判](./thinking-frameworks/observation-analysis-judgment.md)（Observation, Analysis, and Judgment） | 問題解決を観察・分析・判断の3段階に分け、事実を確かめ終える前に打ち手へ飛ぶことを防ぐ |
 | AT-0016 | 🌊 思考法 | [ロジカルシンキング](./thinking-methods/logical-thinking.md)（Logical Thinking） | 主張と根拠を筋道立てて結びつける |
 | AT-0017 | 🌊 思考法 | [クリティカルシンキング](./thinking-methods/critical-thinking.md)（Critical Thinking） | 前提や根拠を吟味し、思い込みを排する |
 | AT-0018 | 🌊 思考法 | [ラテラルシンキング](./thinking-methods/lateral-thinking.md)（Lateral Thinking） | 前提を飛び越えて新しい発想を生む |

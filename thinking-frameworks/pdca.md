@@ -52,3 +52,4 @@ flowchart LR
 ## 関連
 - [kpt](./kpt.md)（KPT）— Check/Act の振り返りに使える。
 - [hypothesis-thinking](../thinking-methods/hypothesis-thinking.md)（仮説思考）
+- [observation-analysis-judgment](./observation-analysis-judgment.md)（観分判）— 原因を突き止めて実行策を決めるまでを担う。決めた策を回す段階が PDCA。

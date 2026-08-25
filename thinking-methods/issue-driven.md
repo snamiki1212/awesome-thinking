@@ -60,3 +60,4 @@ tags: [問題解決, 意思決定, 生産性]
 - [first-principles](../thinking-mental-models/first-principles.md)（第一原理思考）— 問いを本質まで掘り下げる視点として併用できる。
 - [logic-tree](../thinking-frameworks/logic-tree.md)（ロジックツリー）— イシューを解ける大きさのサブイシューへ分解する型。
 - [decision-matrix](../thinking-frameworks/decision-matrix.md)（意思決定マトリクス）— 見極めた論点に対する選択肢を、評価基準で比較して決める型。
+- [observation-analysis-judgment](../thinking-frameworks/observation-analysis-judgment.md)（観分判）— 観察段階で、答えを出すべき問題を絞るときに効く。
