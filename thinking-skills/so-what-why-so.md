@@ -77,3 +77,4 @@ flowchart TB
 - [logic-tree](../thinking-frameworks/logic-tree.md)（ロジックツリー）— 縦に分解した木の各つながりを So What? / Why So? で点検する。
 - [abstraction-and-concretization](./abstraction-and-concretization.md)（抽象化と具体化）— 上下の往復という骨格を共有する。
 - [5-whys](../thinking-frameworks/5-whys.md)（なぜなぜ分析）— 「なぜ」が似るが、原因を問う点で別物（使い分けは上記）。
+- [teleological-and-causal-explanation](./teleological-and-causal-explanation.md)（目的論的説明と因果的説明）— Why So? が問う根拠に加えて、目的と原因という2つの「なぜ」を切り分ける。

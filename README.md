@@ -104,6 +104,7 @@ flowchart TB
 | AT-0034 | ⚡ 思考術 | [虫の目・鳥の目・魚の目](./thinking-skills/birds-worms-fish-eye.md)（Bird's-eye, Worm's-eye, and Fish's-eye View） | 細部・全体・流れの3視点に切り替えて多面的に捉える |
 | AT-0035 | ⚡ 思考術 | [アクティブリコール](./thinking-skills/active-recall.md)（Active Recall） | 見ずに思い出して書き出し、理解の穴を見つける |
 | AT-0036 | ⚡ 思考術 | [So What? / Why So?](./thinking-skills/so-what-why-so.md) | 「だから何が言える？」と「なぜそう言える？」を往復し、結論と根拠の縦のつながりを点検する |
+| AT-0038 | ⚡ 思考術 | [目的論的説明と因果的説明](./thinking-skills/teleological-and-causal-explanation.md)（Teleological and Causal Explanation） | 「なぜ？」を、これからの目的を訊く「何のためにやるのか」と、過去の原因を訊く「なぜそうなったのか」に切り分けてから答える |
 
 ## ディレクトリ構成
 
