@@ -44,3 +44,4 @@ tags: [分析, 意思決定]
 - [map-is-not-the-territory](../thinking-mental-models/map-is-not-the-territory.md)（地図は領土ではない）
 - [negative-capability](./negative-capability.md)（ネガティブ・ケイパビリティ）— 性急な結論を保留する構えとして併用しやすい。
 - [essentialism](./essentialism.md)（エッセンシャル思考）— 「これは本当に重要か」と前提を吟味する姿勢が重なる。
+- [teleological-and-causal-explanation](../thinking-skills/teleological-and-causal-explanation.md)（目的論的説明と因果的説明）— 「そもそも何のためか」を問うとき、原因の問いと混ぜないための切り分け。

@@ -58,3 +58,4 @@ flowchart TD
 - [logic-tree](./logic-tree.md)（ロジックツリー）— 原因が分岐する場合に併用。
 - [hypothesis-thinking](../thinking-methods/hypothesis-thinking.md)（仮説思考）
 - [so-what-why-so](../thinking-skills/so-what-why-so.md)（So What? / Why So?）— 「なぜ」が似るが、原因ではなく根拠を問う別物。
+- [teleological-and-causal-explanation](../thinking-skills/teleological-and-causal-explanation.md)（目的論的説明と因果的説明）— この手順を使う前に、その「なぜ」が原因を問うものかを確かめる。
