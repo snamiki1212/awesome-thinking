@@ -1,6 +1,6 @@
 ---
 title: 目的論的説明と因果的説明
-id: AT-0037
+id: AT-0038
 titles:
   en: Teleological and Causal Explanation
 slug: teleological-and-causal-explanation

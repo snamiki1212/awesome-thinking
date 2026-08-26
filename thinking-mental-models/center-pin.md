@@ -52,3 +52,4 @@ tags: [意思決定, 問題解決, 戦略]
 - [issue-driven](../thinking-methods/issue-driven.md)（イシュー思考）— 「どの問いに集中するか」を定める構えと組で使える。
 - [systems-thinking](../thinking-methods/systems-thinking.md)（システム思考）— つながりの中で「波及の起点（レバレッジ・ポイント）」を見つける視点。
 - [essentialism](../thinking-methods/essentialism.md)（エッセンシャル思考）— 「重要な少数に集中」を行動指針にした流儀。レンズと組で使える。
+- [observation-analysis-judgment](../thinking-frameworks/observation-analysis-judgment.md)（観分判）— 判断段階で、波及の大きい一点に打ち手を絞るときに使える。
