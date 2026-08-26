@@ -30,3 +30,4 @@
 * [手書き文書には規則だけを書き、実体の列挙は index.md に委ねる](./20260713-rules-not-inventory/) - CLAUDE.md・トップ README の「ディレクトリ構成」節から増減する実体の列挙を除き、配置の規則だけを書くと定める。
 * [4タイプのディレクトリ名を thinking- prefix で統一する](./20260713-thinking-prefix-for-type-directories/) - メインコンテンツの4タイプを一覧で判別できるよう、ディレクトリ名を thinking- prefix で統一すると定めた記録。
 * [英語名など多言語の正式名を frontmatter の titles で管理する](./20260713-titles-frontmatter-for-multilingual-names/) - 多言語の正式名を frontmatter の拡張フィールド titles（言語コード→名称のマップ）で管理し、トップ README の一覧に英語名を併記する。
+* [外部リストからの一括輸入は候補台帳で管理し、却下はパターン単位で集約する](./20260826-bulk-import-from-external-lists/) - 外部の awesome リストから思考ツールを一括輸入するとき、判定の途中経過を docs/import-candidates.md で管理し、機械的な却下は却下パターン単位で out-of-scope.md に集約する運用を定める。

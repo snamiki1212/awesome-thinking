@@ -19,10 +19,12 @@ PR 単位の詳細は、各バージョンの [GitHub Releases](https://github.c
 - [AT-0036: So What? / Why So?](./thinking-skills/so-what-why-so.md)（思考術）を収録した。
 - [AT-0037: 観分判](./thinking-frameworks/observation-analysis-judgment.md)（思考フレームワーク）を収録した。
 - [AT-0038: 目的論的説明と因果的説明](./thinking-skills/teleological-and-causal-explanation.md)（思考術）を収録した。
+- 外部リストからの輸入候補を記録する [輸入候補の台帳](./docs/import-candidates.md) を新設した。
 
 ### Changed
 
 - 変更履歴と GitHub Releases を併用する運用を導入した。
+- 一括輸入で機械的に落とした却下を、[収録対象外リスト](./docs/out-of-scope.md) に却下パターン単位で集約する運用にした。
 
 ## [v0.1.0] - 2026-07-13
 
