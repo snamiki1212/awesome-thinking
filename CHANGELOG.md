@@ -17,6 +17,7 @@ PR 単位の詳細は、各バージョンの [GitHub Releases](https://github.c
 ### Added
 
 - [AT-0036: So What? / Why So?](./thinking-skills/so-what-why-so.md)（思考術）を収録した。
+- [AT-0037: 観分判](./thinking-frameworks/observation-analysis-judgment.md)（思考フレームワーク）を収録した。
 
 ### Changed
 

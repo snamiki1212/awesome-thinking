@@ -47,3 +47,4 @@ tags: [問題解決, 意思決定]
 - [issue-driven](./issue-driven.md)（イシュー思考）— 仮説を立てる前に「そもそも解くべき問い」を見極める構え。組で使う。
 - [kwl-chart](../thinking-frameworks/kwl-chart.md)（KWLチャート）— K（現時点の理解）と W（問い）を立て、L で検証する流れが仮説→検証に近い。
 - [analogical-reasoning](./analogical-reasoning.md)（アナロジー思考）— 似た事例から転用した解は仮説であり、検証の流れにつながる。
+- [observation-analysis-judgment](../thinking-frameworks/observation-analysis-judgment.md)（観分判）— 分析段階が仮説を立てて検証する進め方そのもの。
